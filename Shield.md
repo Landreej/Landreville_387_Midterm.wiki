@@ -1,4 +1,4 @@
-#**SHIELD:**
+# **SHIELD:**
 
 ![Image of Adafruit "Music Maker"](http://www.tinyosshop.com/image/cache/data/ARDUINO/Shield/G54DC5C9C92DA2-1-600x600.jpg)
 
