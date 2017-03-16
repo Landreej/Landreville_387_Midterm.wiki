@@ -1,4 +1,4 @@
-# *FINISHED PRODUCT:*
+## *FINISHED PRODUCT:*
 
 The finished product should be wired like this. The wires must go into the secondary, interior pins of the shield and NOT the Arduino Uno itself, however these pins accomplish the same task, and this image should make things easier to understand.
 
