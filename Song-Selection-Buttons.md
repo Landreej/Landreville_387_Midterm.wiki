@@ -5,42 +5,42 @@ Another addition to the base code I added was the song selection buttons. These 
 ![Button Wiring](https://www.arduino.cc/en/uploads/Tutorial/button.png)
 For my example, I used three buttons to control three songs. To do this, simply repeat the process above three times, making sure not to use any of the same rows as a previous button. In order to not interfere with the shield, I used digital pins 5, 8 and 9, as these pins are unused by the shield. To simplify things for future expansion, I created variables that store the value of my input pins, called button1, button2, and button3. 
 
-int button1 = 5;  
-int button2 = 8;  
-int button3 = 9;  
+    int button1 = 5;  
+    int button2 = 8;  
+    int button3 = 9;  
 
 These variables must be initialized before the setup function in the example code. In the setup function, the pins must each be set as input pins.
 
-void setup() {  
-  pinMode(button1, INPUT);  
-  pinMode(button2, INPUT);  
-  pinMode(button3, INPUT);  
-…
+    void setup() {  
+      pinMode(button1, INPUT);  
+      pinMode(button2, INPUT);  
+      pinMode(button3, INPUT);  
+    …
 
 These button values will be read by the Arduino using simple “if” statements in order to change the song selection. This is done within the “loop” function, as such:
 
-void loop() {    
-  if (digitalRead(button1) == HIGH){  
-      musicPlayer.startPlayingFile("track001.mp3");  
-      while(musicPlayer.playingMusic){  
-          VolumeControl();  
-      }  
-      delay(1000);  
-   }  
-   if (digitalRead(button2) == HIGH){  
-      musicPlayer.startPlayingFile("track002.mp3");  
-      while(musicPlayer.playingMusic){  
-          VolumeControl();  
-      }  
-      delay(1000);  
-    }  
-    if (digitalRead(button3) == HIGH){  
-       musicPlayer.startPlayingFile("track003.mp3");  
-       while(musicPlayer.playingMusic){  
-          VolumeControl();  
+    void loop() {    
+      if (digitalRead(button1) == HIGH){  
+          musicPlayer.startPlayingFile("track001.mp3");  
+          while(musicPlayer.playingMusic){  
+              VolumeControl();  
+          }  
+          delay(1000);  
        }  
-       delay(1000);  
+       if (digitalRead(button2) == HIGH){  
+          musicPlayer.startPlayingFile("track002.mp3");  
+          while(musicPlayer.playingMusic){  
+              VolumeControl();  
+          }  
+          delay(1000);  
+        }  
+        if (digitalRead(button3) == HIGH){  
+           musicPlayer.startPlayingFile("track003.mp3");  
+           while(musicPlayer.playingMusic){  
+              VolumeControl();  
+           }  
+           delay(1000);  
+        }  
     }  
-}  
 
 The VolumeControl() Function calls the function discussed in the previous page, which allows for the volume to be changed while each song is playing. This code does not allow you to choose a new song until one second after the previous song has completed. 
