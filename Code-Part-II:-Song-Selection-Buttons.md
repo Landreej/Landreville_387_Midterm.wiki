@@ -9,6 +9,8 @@ For my example, I used three buttons to control three songs. To do this, simply 
     int button2 = 8;  
     int button3 = 9;  
 
+### [Continue to Finished Project](https://github.com/Landreej/Landreville_387_Midterm/wiki/Finished-Project)
+
 These variables must be initialized before the setup function in the example code. In the setup function, the pins must each be set as input pins.
 
     void setup() {  
