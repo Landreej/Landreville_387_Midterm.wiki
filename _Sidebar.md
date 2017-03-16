@@ -14,6 +14,6 @@
 
 ###  [Finished Project](https://github.com/Landreej/Landreville_387_Midterm/wiki/Finished-Project)
 
-####  [Arduino Code](https://github.com/Landreej/Landreville_387_Midterm/blob/master/Midterm_Final_Project.ino)
+####  [(Arduino Code)](https://github.com/Landreej/Landreville_387_Midterm/blob/master/Midterm_Final_Project.ino)
 
-####  [Adafruit VS1053 Libraries](https://github.com/Landreej/Landreville_387_Midterm/tree/master/Adafruit_VS1053)
+####  [(Adafruit VS1053 Libraries)](https://github.com/Landreej/Landreville_387_Midterm/tree/master/Adafruit_VS1053)
