@@ -1,4 +1,4 @@
-**VOLUME CONTROL:**
+## **VOLUME CONTROL:**
 
 In order to add a volume control function to the shield, you will need to find an input device that appropriately matches your needs. For mine, I used a potentiometer, because I prefer the motion of a knob to the press of a button. To implement a potentiometer as a volume control, you will need to attach the 5V out of the Arduino to one of the outer pins of the potentiometer, ground the other outer pin, and wire the middle pin to one of the Arduinos analog inputs. The wiring should look similar to this: 
 
