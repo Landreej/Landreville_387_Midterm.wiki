@@ -1,6 +1,10 @@
 **VOLUME CONTROL:**
 
-In order to add a volume control function to the shield, you will need to find an input device that appropriately matches your needs. For mine, I used a potentiometer, because I prefer the motion of a knob to the press of a button. To implement a potentiometer as a volume control, you will need to attach the 5V out of the Arduino to one of the outer pins of the potentiometer, ground the other outer pin, and wire the middle pin to one of the Arduinos analog inputs. As far as code goes, you must first define the analog pin as an input. To make my code simpler, I created a new method called VolumeControl() so that I would only have to write one line each time it was called rather than three. This is also very useful if you want to add more things for the code to do while also checking for the volume change. The code I wrote within the method is as follows:
+In order to add a volume control function to the shield, you will need to find an input device that appropriately matches your needs. For mine, I used a potentiometer, because I prefer the motion of a knob to the press of a button. To implement a potentiometer as a volume control, you will need to attach the 5V out of the Arduino to one of the outer pins of the potentiometer, ground the other outer pin, and wire the middle pin to one of the Arduinos analog inputs. The wiring should look similar to this: 
+
+![Arduino Potentiometer Wiring](http://cdn2.bigcommerce.com/server800/a8995/product_images/uploaded_images/arduino-pot-bb.png?t=1407974685)
+
+As far as code goes, you must first define the analog pin as an input. To make my code simpler, I created a new method called VolumeControl() so that I would only have to write one line each time it was called rather than three. This is also very useful if you want to add more things for the code to do while also checking for the volume change. The code I wrote within the method is as follows:
 
     volumeControl = analogRead(A2);
     volume = (100 - (volumeControl/11));
