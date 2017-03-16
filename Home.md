@@ -1,4 +1,4 @@
-# Welcome to the Landreville_387_Midterm wiki!
+# Welcome to the Emory Landreville's 387 Midterm wiki!
 
 ## **OVERVIEW:**
 
