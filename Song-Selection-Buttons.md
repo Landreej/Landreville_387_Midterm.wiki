@@ -1,4 +1,4 @@
-# *SONG SELECTION BUTTONS:*
+## *SONG SELECTION BUTTONS:*
 
 Another addition to the base code I added was the song selection buttons. These are a series of three buttons which, when pressed, determine the song that will play. To implement these using a simple momentary button with two legs, you must connect one of the legs to 5V, and the other leg to a digital input on the Arduino. You must ground the second leg through a 10kOhm Resistor. The wiring should look like this, although a different input pin must be used.
 
