@@ -3,7 +3,6 @@
 Another addition to the base code I added was the song selection buttons. These are a series of three buttons which, when pressed, determine the song that will play. To implement these using a simple momentary button with two legs, you must connect one of the legs to 5V, and the other leg to a digital input on the Arduino. You must ground the second leg through a 10kOhm Resistor. The wiring should look like this, although a different input pin must be used.
 
 ![Button Wiring](https://www.arduino.cc/en/uploads/Tutorial/button.png)
- 
 For my example, I used three buttons to control three songs. To do this, simply repeat the process above three times, making sure not to use any of the same rows as a previous button. In order to not interfere with the shield, I used digital pins 5, 8 and 9, as these pins are unused by the shield. To simplify things for future expansion, I created variables that store the value of my input pins, called button1, button2, and button3. 
 int button1 = 5;
 int button2 = 8;
