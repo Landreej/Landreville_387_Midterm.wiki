@@ -2,7 +2,7 @@
 
 ![Adafruit Music Maker with Parts](https://cdn-learn.adafruit.com/assets/assets/000/016/644/large1024/adafruit_products_1788-02.jpg?1400269877)
 
-* To begin assembly, the header pins need to be soldered to the shield. 
+### To begin assembly, the additional pieces need to be soldered to the shield. 
 * This is started by breaking the 36 pin header that is included with the shield into a 10 pin piece, two 8 pin pieces, and a 6 pin piece.   
 * These need to be soldered to the shield, and it is easiest to use the Arduino as a base.   
 * Place the long end of the pin pieces into the corresponding slots in the Arduino.   
