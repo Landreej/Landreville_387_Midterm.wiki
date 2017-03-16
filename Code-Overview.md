@@ -1,4 +1,4 @@
-## **CODE:**
+## **CODE OVERVIEW:**
 
 The code libraries for the VS1053B Codec chip can be downloaded here: 
 https://github.com/adafruit/Adafruit_VS1053_Library
